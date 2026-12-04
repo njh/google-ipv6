@@ -9,7 +9,7 @@ It is a statically generated website built using [Ruby].
 
 ## Development
 
-You may need to install a recent version of ruby of my computer before you can run the scripts.
+You may need to install a recent version of ruby on your computer before you can run the scripts.
 I use [rbenv] to install and manage different versions of ruby
 
 First make sure you have [Bundler] installed:
