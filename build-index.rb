@@ -10,7 +10,7 @@ data = {
   :countries => []
 }
 
-File.open('worldmap.js') do |file|
+File.open('worldmap.js', encoding: 'UTF-8') do |file|
 
   file.each do |line|
     if line =~ /Per country IPv6 data, as of (.+)\./

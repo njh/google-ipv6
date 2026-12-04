@@ -11,7 +11,7 @@ countries = {
 
 # First gather the data
 Dir.glob('public/google-ipv6-by-country-*.json') do |filename|
-  data = JSON.parse(File.read(filename))
+  data = JSON.parse(File.read(filename, encoding: 'UTF-8'))
   date = Time.parse(data['updated_at']).strftime('%Y-%m-%d')
   data['countries'].each do |country|
     code = country['code'].downcase
