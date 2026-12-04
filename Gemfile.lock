@@ -1,19 +1,15 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.0)
-      public_suffix (>= 2.0.2, < 8.0)
     erubi (1.13.1)
-    public_suffix (6.0.2)
     rake (13.4.2)
-    tilt (2.9.0)
+    tilt (2.10.0)
 
 PLATFORMS
   arm64-darwin-23
   ruby
 
 DEPENDENCIES
-  addressable
   erubi
   rake
   tilt
